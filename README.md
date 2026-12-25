@@ -2,6 +2,10 @@
 
 Juego de acción por oleadas en pixel art para el navegador. Un cazador con un farol aguanta la noche en un bosque maldito: te mueves, apuntas y atacas, recoges ámbar para subir de nivel y eliges mejoras. El farol es tu visión y se va apagando; si no recoges aceite, el bosque se te viene encima a oscuras.
 
+**[Jugar Umbral](https://jdmahecha1.github.io/umbral/)**: en el navegador, en computador o celular, sin instalar nada.
+
+![Partida de Umbral: el cazador ataca con la hoz a una horda mientras el farol se apaga](docs/partida.gif)
+
 > En desarrollo: ya se puede jugar una noche completa, de principio a fin.
 
 ## Cómo se juega
